@@ -39,3 +39,9 @@ map({ "n" }, "<S-h>", "<C-w>h", { desc = "Go to Left Window", remap = true })
 map({ "n" }, "<S-l>", "<C-w>l", { desc = "Go to Right Window", remap = true })
 map({ "n" }, "<S-j>", "<C-w>j", { desc = "Go to Lower Window", remap = true })
 map({ "n" }, "<S-k>", "<C-w>k", { desc = "Go to Upper Window", remap = true })
+
+-- reload
+map({ "n" }, "<leader>rr", function()
+  vim.cmd.so("%")
+  vim.notify("Reloaded!", vim.log.levels.INFO)
+end, { desc = "Reload Current File" })
