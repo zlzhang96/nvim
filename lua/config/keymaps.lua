@@ -28,6 +28,7 @@ map({ "i", "x", "n", "s" }, "<C-s>", "<cmd>w<cr><cmd>echo 'Changes Saved!'<cr><e
 map("n", "<leader>wx", "<C-W>c", { desc = "Delete Window", remap = true })
 
 -- buffers
+map({ "n" }, "<leader>bf", "<cmd>FlyBuf<cr>", { desc = "FlyBuf Buffer List" })
 map("n", "<leader>bx", function()
   Snacks.bufdelete()
 end, { desc = "Delete Buffer" })
