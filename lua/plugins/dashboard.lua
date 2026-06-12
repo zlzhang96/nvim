@@ -1,4 +1,6 @@
--- Random ASCII art header on startup
+-- Dashboard customization: random ASCII art header + custom keys
+-- See LazyVim defaults: ~/AppData/Local/nvim-data/lazy/LazyVim/lua/lazyvim/plugins/ui.lua
+
 local headers = {
   -- 绫波レイ
   table.concat({
@@ -104,6 +106,19 @@ return {
     dashboard = {
       preset = {
         header = picked,
+        -- stylua: ignore
+        keys = {
+          -- LazyVim defaults (from ui.lua)
+          { icon = " ", key = "f", desc = "Find File", action = ":lua Snacks.dashboard.pick('files')" },
+          { icon = " ", key = "n", desc = "New File", action = ":ene | startinsert" },
+          { icon = " ", key = "g", desc = "Find Text", action = ":lua Snacks.dashboard.pick('live_grep')" },
+          { icon = " ", key = "r", desc = "Recent Files", action = ":lua Snacks.dashboard.pick('oldfiles')" },
+          { icon = " ", key = "c", desc = "Config", action = ":lua Snacks.dashboard.pick('files', {cwd = vim.fn.stdpath('config')})" },
+          { icon = " ", key = "s", desc = "Restore Session", section = "session" },
+          { icon = " ", key = "x", desc = "Lazy Extras", action = ":LazyExtras" },
+          { icon = "󰒲 ", key = "l", desc = "Lazy", action = ":Lazy" },
+          { icon = " ", key = "q", desc = "Quit", action = ":qa" },
+        },
       },
     },
   },
