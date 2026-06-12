@@ -31,3 +31,11 @@ map("n", "<leader>wx", "<C-W>c", { desc = "Delete Window", remap = true })
 map("n", "<leader>bx", function()
   Snacks.bufdelete()
 end, { desc = "Delete Buffer" })
+
+-- swap: C-h/l for buffers (high freq), S-h/l for windows
+map({ "n" }, "<C-h>", "<cmd>bprevious<cr>", { desc = "Prev Buffer" })
+map({ "n" }, "<C-l>", "<cmd>bnext<cr>", { desc = "Next Buffer" })
+map({ "n" }, "<S-h>", "<C-w>h", { desc = "Go to Left Window", remap = true })
+map({ "n" }, "<S-l>", "<C-w>l", { desc = "Go to Right Window", remap = true })
+map({ "n" }, "<S-j>", "<C-w>j", { desc = "Go to Lower Window", remap = true })
+map({ "n" }, "<S-k>", "<C-w>k", { desc = "Go to Upper Window", remap = true })
