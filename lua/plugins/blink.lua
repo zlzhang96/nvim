@@ -4,6 +4,7 @@ return {
     "saghen/blink.cmp",
     opts = {
       completion = {
+        -- menu = { border = "single", winhighlight = "Normal:BlinkCmpMenu,FloatBorder:ErrorMsg,CursorLine:BlinkCmpMenuSelection,Search:None" },
         menu = { border = "single" },
         documentation = { window = { border = "single" } },
       },
