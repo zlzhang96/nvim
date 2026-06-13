@@ -29,6 +29,9 @@ map("n", "<leader>wx", "<C-W>c", { desc = "Delete Window", remap = true })
 
 -- buffers
 map({ "n" }, "<leader>bf", "<cmd>FlyBuf<cr>", { desc = "FlyBuf Buffer List" })
+map("n", "<C-x>", function()
+  Snacks.bufdelete()
+end, { desc = "Close Buffer" })
 map("n", "<leader>bx", function()
   Snacks.bufdelete()
 end, { desc = "Delete Buffer" })

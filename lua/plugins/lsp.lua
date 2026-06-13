@@ -9,19 +9,8 @@ return {
     opts = {
       servers = {
         pyright = {},
+        rust_analyzer = {},
       },
     },
   },
-
-  -- Add more servers here. Examples:
-  -- {
-  --   "neovim/nvim-lspconfig",
-  --   opts = {
-  --     servers = {
-  --       rust_analyzer = {},
-  --       gopls = {},
-  --       bashls = {},
-  --     },
-  --   },
-  -- },
 }
